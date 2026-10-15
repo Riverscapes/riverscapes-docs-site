@@ -44,6 +44,10 @@ A term (*sensu* [Jeschke et al. 2019](https://dx.doi.org/10.1139/facets-2019-000
 
 A raster dataset representing the elevation of the Earth's surface at a regular grid of points. DEMs are a fundamental input to nearly all Riverscapes network models, providing the topographic information needed to derive flow direction, slope, drainage area, channel geometry, and valley bottom extent. Common sources include the USGS 3DEP (10 m and 1 m resolution) and LiDAR-derived products. The preferred file format for DEMs in Riverscapes projects is [GeoTIFF](#geotiff).
 
+## DGO - Discrete Geographic Object
+
+When the valley bottom is split into a sampling frame of polygons, each polygon is known as a discrete geographic object or DGO. In our riverscape tools, the VBET model produces DGOs and also [IGO points](#igo---integrated-geographic-object) at the center of each polygon.
+
 ## EPSG
 
 A catalog of coordinate reference systems maintained by the International Association of Oil & Gas Producers. Providing an EPSG number is a shortcut for the full specification of a coordinate system. For example `EPSG:4326` corresponds to [WGS84](#wgs84), the World Geodetic System 1984 used in GPS. See [epsg.io](https://epsg.io/) to discover coordinate systems worldwide.
@@ -91,6 +95,10 @@ A specific level in the [HUC](#huc---hydrologic-unit-code) hierarchy identified 
 
 A [Riverscapes-compliant](#riverscapes-compliant) network model that uses regional regression curves to calculate low and typical flood discharges and associated stream power for each reach of a river network. These hydrologic estimates provide a consistent, nationally scalable picture of flow regime and hydraulic energy that informs other Riverscapes models and helps managers contextualize restoration potential and geomorphic sensitivity. See [Hydrologic Context documentation](https://tools.riverscapes.net/hydro/).
 
+## IGO - Integrated Geographic Object
+
+IGOs, or integrated geographic objects, are simply points positioned along the centerline of a riverscape (red dots in the figure) on which we store riverscape metrics. IGOs are spaced at the midpoint of the [DGO (discrete geographic object)](#dgo---discrete-geographic-object) of the riverscape. Put another way, IGOs simplify a segmented polygon riverscape network (i.e. the valley bottom chopped up longitudinally) into a point representation of the riverscape.
+
 ## project.rs.xml
 
 The plain-text XML metadata manifest at the root of every [Riverscapes Project](#riverscapes-project). This file is the "magic sauce" of the Riverscapes data standard — it describes the project type, all input and output data files, their relationships, and provenance metadata. It must validate against the [Riverscapes XSD](#xsd---xml-schema-definition), and its presence is what makes a folder of data recognizable to the [Data Exchange](https://data.riverscapes.net), [Riverscapes Viewers](#riverscapes-viewer), and [Cybercastor](#cybercastor). The file can be authored by hand, generated programmatically with the [rsxml](#rsxml) Python package, or managed via [rscli](#rscli). See [project XML documentation](/standards/Project/projectxml).
@@ -121,7 +129,7 @@ A [Riverscapes-compliant](#riverscapes-compliant) network model and the first st
 
 ## RME - Riverscapes Metric Engine
 
-A [Riverscapes-compliant](#riverscapes-compliant) network model that synthesizes outputs from all other production-grade tools in the Riverscapes waterfall into a single, comprehensive dataset for assessing riverscape health. Metrics are attached to Discrete Geographic Object (DGO) polygons and Integrated Geographic Object (IGO) points produced by [VBET](#vbet---valley-bottom-extraction-tool): metrics with a "dgo" prefix summarize a single DGO, while metrics with an "igo" prefix aggregate values over a moving window of adjacent DGOs. RME outputs are the primary data layer used in the [Riverscapes Viewer](#riverscapes-viewer) for planning and prioritization. See [RME documentation](https://tools.riverscapes.net/rme/).
+A [Riverscapes-compliant](#riverscapes-compliant) network model that synthesizes outputs from all other production-grade tools in the Riverscapes waterfall into a single, comprehensive dataset for assessing riverscape health. Metrics are attached to [Discrete Geographic Object (DGO)](#dgo---discrete-geographic-object) polygons and [Integrated Geographic Object (IGO)](#igo---integrated-geographic-object) points produced by [VBET](#vbet---valley-bottom-extraction-tool): metrics with a "dgo" prefix summarize a single DGO, while metrics with an "igo" prefix aggregate values over a moving window of adjacent DGOs. RME outputs are the primary data layer used in the [Riverscapes Viewer](#riverscapes-viewer) for planning and prioritization. See [RME documentation](https://tools.riverscapes.net/rme/).
 
 ## Riverscapes Project
 
