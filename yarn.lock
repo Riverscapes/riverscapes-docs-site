@@ -3609,9 +3609,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@riverscapes/docusaurus-theme@npm:1.3.0":
-  version: 1.3.0
-  resolution: "@riverscapes/docusaurus-theme@npm:1.3.0"
+"@riverscapes/docusaurus-theme@npm:1.3.1":
+  version: 1.3.1
+  resolution: "@riverscapes/docusaurus-theme@npm:1.3.1"
   dependencies:
     loglevel: "npm:^1.9.2"
   peerDependencies:
@@ -3619,7 +3619,7 @@ __metadata:
     "@docusaurus/theme-classic": ^3.9.1
     react: ^19.0.0
     react-dom: ^19.0.0
-  checksum: 10c0/8d45a02896ecbc97c8080db1761a4824eabdeb33fbc9405b9ca1c732436965f177483587e59fc37e008d7e19ba64b391b74da76cae9bbf98f68828bb3c82569a
+  checksum: 10c0/bef3ff75f8dbda010f6eee0738180ad3e828d13fa595f86cc7c7d78359b5c003d29b17faa6aef79d771a6d7d52ba2b0b20087dcde5a2e5b58c0dbe75b7fe3ceb
   languageName: node
   linkType: hard
 
@@ -3636,7 +3636,7 @@ __metadata:
     "@docusaurus/types": "npm:3.10.1"
     "@eslint/js": "npm:^10.0.1"
     "@mdx-js/react": "npm:^3.1.1"
-    "@riverscapes/docusaurus-theme": "npm:1.3.0"
+    "@riverscapes/docusaurus-theme": "npm:1.3.1"
     "@typescript-eslint/eslint-plugin": "npm:8.62.0"
     "@typescript-eslint/parser": "npm:8.62.0"
     clsx: "npm:^2.1.1"
