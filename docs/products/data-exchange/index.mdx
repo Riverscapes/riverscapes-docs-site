@@ -23,14 +23,14 @@ banner: true
       title: "Open the Riverscapes Data Exchange",
       logoUrl: "https://cdn.riverscapes.net/icons/products/data-exchange/data-exchange.svg",
       toolUrl: "https://data.riverscapes.net",
-      description: "Search, browse, and download riverscapes data. Free to access. No account required to discover public data."
+      description: "Search, browse, and download riverscapes data. Free to access; sign up required."
     }
   ]}
 />
 
 ## What's Already in There
 
-The Data Exchange is not an empty repository waiting to be filled — it already holds a massive, freely accessible body of riverscapes data produced by the Consortium and its partners:
+The Data Exchange is not an empty repository waiting to be filled — it holds a massive, freely accessible body of riverscapes data produced by the Consortium and its partners:
 
 - **115,000+ projects** covering virtually every HUC10 watershed in the conterminous United States
 - **10+ model types** per watershed: [RSContext](https://tools.riverscapes.net/rscontext/), [VBET](https://tools.riverscapes.net/vbet/), [BRAT](https://tools.riverscapes.net/brat/), [RCAT](https://tools.riverscapes.net/rcat/), [TauDEM](https://tools.riverscapes.net/taudem/), [Anthro](https://tools.riverscapes.net/anthro/), [Metric Engine](https://tools.riverscapes.net/rme/), and more
@@ -45,6 +45,7 @@ This is the third consecutive continental-scale production run. All previous run
 Everything in the Data Exchange is stored as a **Riverscapes project** — a structured folder of data files accompanied by a plain-text `project.rs.xml` metadata file. This file is the key to the whole system: it tells the Data Exchange what type of project it is, what data it contains, where the files are, how they relate to each other, and who produced them.
 
 Because every project follows this standard, the Data Exchange can:
+
 - Display any project in a [web map viewer](https://viewer.riverscapes.net/software-help/help-web/) embedded directly on the project page
 - Apply curated cartography automatically when the project is opened in QGIS or ArcGIS via the [Riverscapes Viewer](https://viewer.riverscapes.net)
 - Track provenance, version history, and QA/QC status
@@ -68,7 +69,7 @@ Search results can be viewed as a map, a card grid, or a table. The table view s
 
 ### Downloading
 
-Public projects can be downloaded by anyone. Each project page has a **Download** button that packages the project as a zip file. For large projects (>1.5 GB) or selective downloads, use the [QGIS Viewer downloader](https://viewer.riverscapes.net/software-help/help-qgis/qgis-downloader/) or the [rscli command line interface](/products/rscli), both of which download individual files and support regex-based file filtering.
+Public projects can be downloaded by anyone. Each project page has a **Download** button that packages the project as a zip file. For large projects (>1.5 GB) or selective downloads, use the [QGIS Viewer downloader](https://viewer.riverscapes.net/software-help/help-qgis/qgis-downloader/) or the [rscli command line interface](/products/rscli), both of which download individual files and support regex-based file filtering. The QGIS Viewer also allows for viewing the contents of a project without downloading it, using the same tiles that the Web Viewer uses.
 
 For downloading many projects at once, see the [Downloading Multiple Projects](/products/data-exchange/help/download-multiple-projects) guide which covers everything from simple scripts to the full Python API.
 
