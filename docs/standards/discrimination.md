@@ -48,7 +48,7 @@ The Riverscapes Consortium Technical Committee ranks tool grade status using the
 
 Below we elaborate definitions for each tool-grade.
 
-#### Concept
+### Concept
 
 {/* TODO: <img class="float-left" src="/images/tools/grade/TRL_1_256w.png"> **Concept-Grade** <img src="/images/tools/grade/TRL_1_32p.png"> *is the necessary pre-cursor stage to development of any tool, in which the ideas are articulated for what the tool does, what its inputs are, what its outputs are and who its audience might be.* */}
 
@@ -57,17 +57,16 @@ Research begins with ideas, and we formalize those ideas into hypotheses and con
 
 RC does not track "tools" before they exist, but the idea of a concept-grade is helpful and explicit from NASA's original [technological readiness levels](#technological-readiness-levels).
 
-#### Proof-of-Concept
+### Proof-of-Concept
 
 {/*
 TODO: <img class="float-right" src="/images/tools/grade/TRL_2_256w.png">
 **Proof-of-Concept-Grade** <img src="/images/tools/grade/TRL_2_32p.png"> *is a stage in which some preliminary form of a tool has been built, and the tool has been demonstrated to "work" by producing reasonable outputs for an example dataset.*
 */}
 
-
 The vast majority of research papers published in the riverscape sciences that use a tool the author(s) developed are using proof-of-concept-grade tools. That is to say, the results produced are scientifically defensible, the methods described are also defensible, and the investigators executed those methods with tools (e.g. source code and scripts) or workflows that they authored and developed. However, another investigator wishing to repeat the work or apply the workflow to their own dataset would  be unlikely able to *use* the tool of the authors (even if it was Open Source) without significant refactoring or manipulation.
 
-#### Research-Grade
+### Research-Grade
 
 {/* TODO: <img class="float-left" src="/images/tools/grade/TRL_3_256w.png"> */}
 
@@ -77,28 +76,25 @@ The vast majority of research papers published in the riverscape sciences that u
 TODO: If the RC is successful, we will make it easier for more researchers to lift their tools from a proof of concept to research-grade. Research-grade tools are the minimum level required to achieve some degree of F-A-I-R-ness. However, the outputs of such tools can reach broader audiences more effectively, if these tools are made to output Riverscapes Projects that can be easily consumed from a cloud-based Data Exchange and explored with the Riverscapes Viewer.
 */}
 
-
 **Research-Grade** tools are typically those that researchers have built to make their life easier, but the idea of the tool might be alluring to other potential users. Such tools might be associated with a methodological contribution, that other researchers and users would like to apply or replicate, but for them to actually get the tool to work on their machine, with their data might be difficult to impossible.  These tools are sort of "buyer beware", in that they are not really made (yet) for other users (and in the case of open-source, the  "buyers" haven't paid anything... ["you get what you pay for"](https://www.merriam-webster.com/dictionary/you%20get%20what%20you%20pay%20for#:~:text=%E2%80%94used%20to%20say%20that%20a,get%20what%20you%20pay%20for.%22)).
-
 
 Research-grade tools straddle the "research" and "development" [TRLs](#technological-readiness-levels), where some degree of validation of the outputs and its potential utility has been demonstrated. However, the tool's application or utility for users outside the developers research group is limited.
 
-#### Operational-Grade
+### Operational-Grade
 
 Operational-grade tools are firmly in the "development" [TRL](#technological-readiness-levels) realm and are based on validated and demonstrated techniques. These tools can be run by someone other than the original developer, but may require technical familiarity with command-line interfaces or specific software environments. User documentation exists but may be incomplete or assume prior domain knowledge. Operational-grade tools typically work reliably on the intended platform but may have limited error handling and require careful preparation of input data to exact specifications.
 
-#### Professional-Grade
+### Professional-Grade
 
 Professional-grade tools are robust, well-documented, and designed to be used by practitioners with professional expertise in the domain, though not necessarily requiring advanced technical skills. These tools feature polished user interfaces (such as QGIS plugins, ArcGIS toolboxes, or standalone GUIs), comprehensive documentation including worked examples, and produce outputs that are consistently reliable across a variety of datasets and geographic areas. A professional-grade tool can typically be run by any motivated user following the documentation, without requiring assistance from the developers.
 
-#### Production-Grade
+### Production-Grade
 
 Production-grade tools are optimized for scalable, repeatable execution — often running automatically across large numbers of watersheds or geographic areas. They are typically run in batch mode via command line or cloud computing platforms such as [Cybercastor](/products/cybercastor), and produce Riverscapes-compliant outputs discoverable through the [Data Exchange](https://data.riverscapes.net). Production-grade tools have comprehensive automated testing and quality control, and are maintained to a standard that enables consistent and reliable operation at regional or national scales. The Riverscapes network models (RSContext, VBET, BRAT, etc.) are the primary examples of production-grade tools.
 
-#### Commercial-Grade
+### Commercial-Grade
 
 Commercial-grade tools have achieved the highest level of accessibility and are deployed to the broadest possible audiences, including non-technical end users. They are typically delivered as web applications, mobile apps, or plugins to widely-used commercial software. Commercial-grade tools maintain the highest standards for documentation, user support, error handling, and user experience design. The Riverscapes Consortium's web-based products, including the [Data Exchange](https://data.riverscapes.net) and [PBR Explorer](https://pbr.riverscapes.net), are examples of commercial-grade tools.
-
 
 ## Technological Readiness Levels
 
