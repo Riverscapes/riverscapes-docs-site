@@ -47,7 +47,6 @@ Beyond better organization and transparency, the major benefits of riverscapes p
 
 ## Riverscapes Projects
 
-
 Riverscapes projects can also be manually produced for any dataset and analysis to provide it context. For datasets that you want to share with a large audience, but may not produce that many times, it still may be worth the investment.
 
 {/* TODO: <img class="float-right" src="/images/data/Project_VBET_ProjectInfo.png"> The packaging of data into a folder or zip file that can be easily shared, and then opened in any Riverscapes Viewer app is handy. It ensures that your audience will see the data organized as you want it to be, with the right context, and correct symbology. */}
@@ -57,10 +56,9 @@ Riverscapes projects can also be manually produced for any dataset and analysis 
 
 ### Easier to Share with Metadata
 
-![riverscapes viewer metadata](/img/data/RV_LayerMetaData.png)
+![riverscapes viewer metadata](/img/data/Viewer_Layer_Information_Screenshot_2026.min.png)
 
-All layers have easily viewed Metadata from the Project Tree, which allows tracing back individual layers to their original sources or externally referenced projects.
-
+All layers have easily viewed metadata from the Project Tree, which allows tracing back individual layers to their original sources or externally referenced projects.
 
 Riverscapes projects can be stored in the [Riverscapes Data Exchange](/products/data-exchange) and made publicly available. Documentation can be included at various levels:
 
@@ -70,12 +68,14 @@ The following can be entered and edited in the Data Exchange by the project owne
 
 * Project summary
 * Project description
-* User metadata fields (if not locked*)
+* User metadata fields (if not locked)
 * Tags
 
 Summary, description and user metadata can also be entered via the project.rs.xml file. There, a user metadata field can be designed as locked, meaning it will not be editable in the data exchange.  
 
-Moreover, Riverscapes Projects facilitate automated metadata production and housekeeping. An example of the automatically generated metadata for a [production-grade, network tool](https://tools.riverscapes.net) is shown at left.
+Moreover, Riverscapes Projects facilitate automated metadata production and housekeeping. An example of the automatically generated metadata for a [production-grade, network tool](https://tools.riverscapes.net) is shown below.
+
+![Project Metadata shown in Data Exchange](/img/data/DataExchange_ProjectMetadata_Screenshot_2026.min.png)
 
 * Helps you achieve [**F**](https://force11.org/info/the-fair-data-principles/#elementor-toc__heading-anchor-2)indability,   [**A**](https://force11.org/info/the-fair-data-principles/#elementor-toc__heading-anchor-3)ccessibility, and [**R**](https://force11.org/info/the-fair-data-principles/#elementor-toc__heading-anchor-5)e-useability principles.
 
@@ -83,7 +83,7 @@ Moreover, Riverscapes Projects facilitate automated metadata production and hous
 
 Riverscapes projects can be accessed, modified and populated with cloud computing because querying, and batching operations are possible with a consistent data standard and storage. Plus, other riverscape-compliant projects can easily reference each other.
 
-- Helps you achieve [**I**](https://force11.org/info/the-fair-data-principles/#elementor-toc__heading-anchor-4)nteroperability and  [**R**](https://force11.org/info/the-fair-data-principles/#elementor-toc__heading-anchor-5)e-useability principles.
+* Helps you achieve [**I**](https://force11.org/info/the-fair-data-principles/#elementor-toc__heading-anchor-4)nteroperability and  [**R**](https://force11.org/info/the-fair-data-principles/#elementor-toc__heading-anchor-5)e-useability principles.
 
 -----------
 
