@@ -24,6 +24,20 @@ A text-based interface for interacting with software by typing commands into a t
 
 A [Riverscapes-compliant](#riverscapes-compliant) network model that generates polygons representing the spatial extent of a watershed's drainage network, providing a more realistic depiction of stream and river channels than simple polyline networks. It combines buffered flow lines — scaled by upstream contributing drainage area using regional channel-width relationships — with existing waterbody polygons to produce a first-order approximation of the active channel area. Channel Area outputs are a key input to the [VBET](#vbet---valley-bottom-extraction-tool) and [TauDEM](#taudem) tools. See [Channel Area documentation](https://tools.riverscapes.net/channelarea/).
 
+## COG - Cloud-Optimized GeoTIFF
+
+   A [GeoTIFF](#geotiff) file organized internally so that it can be efficiently streamed over HTTP
+   without downloading the entire file. A COG stores reduced-resolution overviews and tiles the raster
+   data into regular blocks, allowing a viewer to fetch only the portion of the image needed for the
+   current zoom level and map extent — rather than pulling down a multi-gigabyte file.
+
+   Riverscapes uses COGs as the delivery format for all raster layers in the
+   [Riverscapes Viewer](#riverscapes-viewer). When a raster dataset is uploaded to the
+   [Data Exchange](https://data.riverscapes.net), it is automatically converted to a COG for
+   tile-based serving. The Viewer then requests individual tiles on demand and applies symbology
+   (color ramps, category breaks) in real time, so users see purpose-built cartography without any
+   pre-rendering step.
+
 ## CONUS
 
 An abbreviation for the **Conterminous United States** (also called the continental United States) — the 48 states that share land borders, excluding Alaska and Hawaii. Used throughout Riverscapes documentation to describe the geographic scope of national model runs, such as the [2025 CONUS Run](/initiatives/2025-CONUS-runs) which produced model outputs for approximately 15,000 HUC10 watersheds across CONUS.
@@ -69,7 +83,11 @@ An open, non-proprietary file format for geospatial vector and raster data, stan
 
 ## GeoTIFF
 
-An open raster file format (`.tif` or `.tiff`) that embeds geographic metadata — coordinate reference system, spatial extent, and pixel resolution — directly inside a standard TIFF image file. GeoTIFF is the recommended raster format for [Riverscapes Projects](#riverscapes-project) because it is widely supported, non-proprietary, and self-describing. Cloud-Optimized GeoTIFF (COG) is a variant optimized for streaming over HTTP and is used for tile-based delivery in the [Riverscapes Viewer](#riverscapes-viewer).
+   An open raster file format (`.tif` or `.tiff`) that embeds geographic metadata — coordinate
+   reference system, spatial extent, and pixel resolution — directly inside a standard TIFF image
+   file. GeoTIFF is the recommended raster format for [Riverscapes Projects](#riverscapes-project)
+   because it is widely supported, non-proprietary, and self-describing. For web-based delivery,
+   Riverscapes uses the [Cloud-Optimized GeoTIFF (COG)](#cog---cloud-optimized-geotiff) variant.
 
 ## GraphQL
 
